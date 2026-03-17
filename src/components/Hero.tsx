@@ -95,7 +95,7 @@ export const Hero = () => {
                   </div>
                   <div>
                     <div className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Current Jutsu</div>
-                    <div className="text-sm font-bold">Django Rasengan</div>
+                    <div className="text-sm font-bold">Full Stack Developer</div>
                   </div>
                 </div>
               </motion.div>
