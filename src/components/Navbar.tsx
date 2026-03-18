@@ -47,9 +47,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-display font-black tracking-tighter flex items-center gap-2"
           >
-            <div className="w-8 h-8 bg-naruto-orange rounded-full flex items-center justify-center">
-              <div className="w-4 h-4 border-2 border-white rounded-full" />
-            </div>
+            <img 
+              src="/logo.png" 
+              alt="logo"
+              className="w-8 h-8 object-contain"
+            />
             SANJAY<span className="text-naruto-orange">DEV</span>
           </motion.a>
           
